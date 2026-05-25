@@ -1,0 +1,35 @@
+BODY{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+
+.MAIN{
+    width: 80%;
+    margin: auto;
+    margin-top: 40px;
+    border: 8PX SOLID BLACK;
+    padding: 30PX;
+    text-align: center;
+}
+
+TABLE{
+    width: 100%;
+    border-collapse: collapse;/*WE DO BORDER="1" THIS CAUSE 2 LINE < THE SOLUTION OF THIS IS "BORDER COLLAPSE" THIS REASON 2 LINE COLLAPSE IN 1 LINE AS WE CAN SEE IN OUTPUT.*/
+    
+}
+
+TH,TD{
+    border: 2PX SOLID BLACK;
+    height: 60PX;
+    text-align: center;
+    font-size: 25PX;
+}
+
+.RECESS{
+    height: 70PX;
+    font-size: 35PX;
+    letter-spacing: 10PX;/* PUT SPACE BETWEEN LETTERS*/
+    font-weight: bold;
+}
